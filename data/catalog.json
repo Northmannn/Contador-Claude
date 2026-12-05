@@ -1,7 +1,7 @@
 {
  "artists": {
   "adoniran barbosa": {
-   "fetched": "2026-11-21T09:47:33+00:00",
+   "fetched": "2026-12-05T23:15:05+00:00",
    "name": "Adoniran Barbosa",
    "tracks": [
     {
@@ -38,20 +38,20 @@
     },
     {
      "artist_ids": [
+      "7vTlV3ajnMxl5l0ahupUeP"
+     ],
+     "artists": "Adoniran Barbosa",
+     "name": "Saudosa Maloca",
+     "uri": "spotify:track:0tI5iMOH9l0724yqazuw5v"
+    },
+    {
+     "artist_ids": [
       "7vTlV3ajnMxl5l0ahupUeP",
       "0yFvXd36g5sNKYDi0Kkvl8"
      ],
      "artists": "Adoniran Barbosa, Elis Regina",
      "name": "Tiro ao Álvaro",
      "uri": "spotify:track:6769YQ7Lhb0OCbRTUr309y"
-    },
-    {
-     "artist_ids": [
-      "7vTlV3ajnMxl5l0ahupUeP"
-     ],
-     "artists": "Adoniran Barbosa",
-     "name": "Saudosa Maloca",
-     "uri": "spotify:track:0tI5iMOH9l0724yqazuw5v"
     },
     {
      "artist_ids": [
@@ -79,20 +79,28 @@
     },
     {
      "artist_ids": [
-      "7vTlV3ajnMxl5l0ahupUeP",
-      "1LOFaxDBvn3YuvarTldGAe"
+      "7vTlV3ajnMxl5l0ahupUeP"
      ],
-     "artists": "Adoniran Barbosa, Gonzaguinha",
-     "name": "Despejo Na Favela",
-     "uri": "spotify:track:6GjihOgwZzhmClyCKktcKI"
+     "artists": "Adoniran Barbosa",
+     "name": "Apaga O Fogo Mané",
+     "uri": "spotify:track:2ED9HofscoyZul6V2YNxa4"
     },
     {
      "artist_ids": [
       "7vTlV3ajnMxl5l0ahupUeP"
      ],
      "artists": "Adoniran Barbosa",
-     "name": "Apaga O Fogo Mané",
-     "uri": "spotify:track:2ED9HofscoyZul6V2YNxa4"
+     "name": "Envelhecer É Uma Arte",
+     "uri": "spotify:track:3ZRn7AcDgklkQcujexUQnj"
+    },
+    {
+     "artist_ids": [
+      "7vTlV3ajnMxl5l0ahupUeP",
+      "1LOFaxDBvn3YuvarTldGAe"
+     ],
+     "artists": "Adoniran Barbosa, Gonzaguinha",
+     "name": "Despejo Na Favela",
+     "uri": "spotify:track:6GjihOgwZzhmClyCKktcKI"
     },
     {
      "artist_ids": [
@@ -107,16 +115,16 @@
       "7vTlV3ajnMxl5l0ahupUeP"
      ],
      "artists": "Adoniran Barbosa",
-     "name": "No Morro Da Casa Verde",
-     "uri": "spotify:track:6fbdjFg0LX6m4heXQkRwgf"
+     "name": "Deus Te Abençõe",
+     "uri": "spotify:track:0FJTeDpmG0Kji0Y4p8ZFUk"
     },
     {
      "artist_ids": [
       "7vTlV3ajnMxl5l0ahupUeP"
      ],
      "artists": "Adoniran Barbosa",
-     "name": "Saudosa Maloca",
-     "uri": "spotify:track:1BSOKVzoPqJh6z6YzvJtkJ"
+     "name": "No Morro Da Casa Verde",
+     "uri": "spotify:track:6fbdjFg0LX6m4heXQkRwgf"
     },
     {
      "artist_ids": [
@@ -131,32 +139,8 @@
       "7vTlV3ajnMxl5l0ahupUeP"
      ],
      "artists": "Adoniran Barbosa",
-     "name": "Trem Das Onze",
-     "uri": "spotify:track:1hRl61m1eC0tcN9v6ENgwW"
-    },
-    {
-     "artist_ids": [
-      "7vTlV3ajnMxl5l0ahupUeP"
-     ],
-     "artists": "Adoniran Barbosa",
      "name": "Praça da Sé",
      "uri": "spotify:track:6qQhEDOORyJQ7wKrwfxAKh"
-    },
-    {
-     "artist_ids": [
-      "7vTlV3ajnMxl5l0ahupUeP"
-     ],
-     "artists": "Adoniran Barbosa",
-     "name": "Envelhecer É Uma Arte",
-     "uri": "spotify:track:3ZRn7AcDgklkQcujexUQnj"
-    },
-    {
-     "artist_ids": [
-      "7vTlV3ajnMxl5l0ahupUeP"
-     ],
-     "artists": "Adoniran Barbosa",
-     "name": "Deus Te Abençõe",
-     "uri": "spotify:track:0FJTeDpmG0Kji0Y4p8ZFUk"
     },
     {
      "artist_ids": [
@@ -171,8 +155,24 @@
       "7vTlV3ajnMxl5l0ahupUeP"
      ],
      "artists": "Adoniran Barbosa",
+     "name": "Saudosa Maloca",
+     "uri": "spotify:track:1BSOKVzoPqJh6z6YzvJtkJ"
+    },
+    {
+     "artist_ids": [
+      "7vTlV3ajnMxl5l0ahupUeP"
+     ],
+     "artists": "Adoniran Barbosa",
      "name": "Vide Verso Meu Endereço",
      "uri": "spotify:track:2AEfrXJcJI0diqOjryWnai"
+    },
+    {
+     "artist_ids": [
+      "7vTlV3ajnMxl5l0ahupUeP"
+     ],
+     "artists": "Adoniran Barbosa",
+     "name": "Trem Das Onze",
+     "uri": "spotify:track:1hRl61m1eC0tcN9v6ENgwW"
     },
     {
      "artist_ids": [
@@ -187,8 +187,8 @@
       "7vTlV3ajnMxl5l0ahupUeP"
      ],
      "artists": "Adoniran Barbosa",
-     "name": "Não Quero Entrar",
-     "uri": "spotify:track:3ZEkudtsTqHtZPdeuFz7Ha"
+     "name": "Joga A Chave",
+     "uri": "spotify:track:3r7SaOss4I41nZ6U8sM7CL"
     },
     {
      "artist_ids": [
@@ -201,7 +201,7 @@
    ]
   },
   "alcione": {
-   "fetched": "2026-11-21T09:47:33+00:00",
+   "fetched": "2026-12-05T23:15:05+00:00",
    "name": "Alcione",
    "tracks": [
     {
@@ -225,16 +225,16 @@
       "0hPar6ePAELiu9rYMdvMEo"
      ],
      "artists": "Alcione",
-     "name": "Sufoco",
-     "uri": "spotify:track:3WaSohmE1Ahd3viZ7nfen2"
+     "name": "Meu ébano",
+     "uri": "spotify:track:0nmEuK27DMGbYmSdh6NtKB"
     },
     {
      "artist_ids": [
       "0hPar6ePAELiu9rYMdvMEo"
      ],
      "artists": "Alcione",
-     "name": "Meu ébano",
-     "uri": "spotify:track:0nmEuK27DMGbYmSdh6NtKB"
+     "name": "Sufoco",
+     "uri": "spotify:track:3WaSohmE1Ahd3viZ7nfen2"
     },
     {
      "artist_ids": [
@@ -249,14 +249,6 @@
       "0hPar6ePAELiu9rYMdvMEo"
      ],
      "artists": "Alcione",
-     "name": "Faz uma loucura por mim",
-     "uri": "spotify:track:5o3xxkrCQI0Df5GOhXHPNk"
-    },
-    {
-     "artist_ids": [
-      "0hPar6ePAELiu9rYMdvMEo"
-     ],
-     "artists": "Alcione",
      "name": "Além Da Cama",
      "uri": "spotify:track:2RrNgbp7PuW8YrgJmd2abS"
     },
@@ -265,8 +257,8 @@
       "0hPar6ePAELiu9rYMdvMEo"
      ],
      "artists": "Alcione",
-     "name": "Depois do prazer - Ao vivo",
-     "uri": "spotify:track:5y55S8DupXk6AiWUThQGMD"
+     "name": "Faz uma loucura por mim",
+     "uri": "spotify:track:5o3xxkrCQI0Df5GOhXHPNk"
     },
     {
      "artist_ids": [
@@ -399,7 +391,7 @@
    ]
   },
   "anavitória": {
-   "fetched": "2026-11-21T09:47:33+00:00",
+   "fetched": "2026-12-05T23:15:05+00:00",
    "name": "ANAVITÓRIA",
    "tracks": [
     {
@@ -431,20 +423,20 @@
     {
      "artist_ids": [
       "1sPg5EHuQXTMElpZ4iUgXe",
-      "2Z0lRIqr997lIUiPtrpKCr"
-     ],
-     "artists": "ANAVITÓRIA, Matheus & Kauan",
-     "name": "Fica",
-     "uri": "spotify:track:3KK3nLgrRdycpnYxPDVfMV"
-    },
-    {
-     "artist_ids": [
-      "1sPg5EHuQXTMElpZ4iUgXe",
       "4iWkwAVzssjb8XgxdoOL6M"
      ],
      "artists": "ANAVITÓRIA, TIAGO IORC",
      "name": "Trevo (Tu)",
      "uri": "spotify:track:01Z18LIRXx7QHzWp2QpDaE"
+    },
+    {
+     "artist_ids": [
+      "1sPg5EHuQXTMElpZ4iUgXe",
+      "2Z0lRIqr997lIUiPtrpKCr"
+     ],
+     "artists": "ANAVITÓRIA, Matheus & Kauan",
+     "name": "Fica",
+     "uri": "spotify:track:3KK3nLgrRdycpnYxPDVfMV"
     },
     {
      "artist_ids": [
@@ -460,24 +452,16 @@
       "1sPg5EHuQXTMElpZ4iUgXe"
      ],
      "artists": "ANAVITÓRIA",
-     "name": "Tenta acreditar",
-     "uri": "spotify:track:20hgA0b2k5RUCgORJmu92T"
-    },
-    {
-     "artist_ids": [
-      "1sPg5EHuQXTMElpZ4iUgXe"
-     ],
-     "artists": "ANAVITÓRIA",
-     "name": "Cor De Marte",
-     "uri": "spotify:track:3kNT9msV6JCFz6NnmDcyp2"
-    },
-    {
-     "artist_ids": [
-      "1sPg5EHuQXTMElpZ4iUgXe"
-     ],
-     "artists": "ANAVITÓRIA",
      "name": "Porque Eu Te Amo",
      "uri": "spotify:track:3idU6lZVKD6hvGjnpSHde8"
+    },
+    {
+     "artist_ids": [
+      "1sPg5EHuQXTMElpZ4iUgXe"
+     ],
+     "artists": "ANAVITÓRIA",
+     "name": "Tenta acreditar",
+     "uri": "spotify:track:20hgA0b2k5RUCgORJmu92T"
     },
     {
      "artist_ids": [
@@ -502,6 +486,14 @@
      "artists": "ANAVITÓRIA",
      "name": "Agora Eu Quero Ir",
      "uri": "spotify:track:2MZLLkfuug0GBfJZypMfml"
+    },
+    {
+     "artist_ids": [
+      "1sPg5EHuQXTMElpZ4iUgXe"
+     ],
+     "artists": "ANAVITÓRIA",
+     "name": "Cor De Marte",
+     "uri": "spotify:track:3kNT9msV6JCFz6NnmDcyp2"
     },
     {
      "artist_ids": [
@@ -661,7 +653,7 @@
    ]
   },
   "armandinho": {
-   "fetched": "2026-11-21T09:47:33+00:00",
+   "fetched": "2026-12-05T23:15:05+00:00",
    "name": "Armandinho",
    "tracks": [
     {
@@ -685,14 +677,6 @@
       "3h7RaVXBvdSNa7LXQtVYqH"
      ],
      "artists": "Armandinho",
-     "name": "Lua Cheia",
-     "uri": "spotify:track:0x1i0F777Y9cSiJJgzxlHQ"
-    },
-    {
-     "artist_ids": [
-      "3h7RaVXBvdSNa7LXQtVYqH"
-     ],
-     "artists": "Armandinho",
      "name": "Outra Noite Que Se Vai",
      "uri": "spotify:track:57wAk7wxxgeadU1gkHlChd"
     },
@@ -709,16 +693,16 @@
       "3h7RaVXBvdSNa7LXQtVYqH"
      ],
      "artists": "Armandinho",
-     "name": "Casinha",
-     "uri": "spotify:track:5R2m3STpw8QAllKI8OuLR4"
+     "name": "Lua Cheia",
+     "uri": "spotify:track:0x1i0F777Y9cSiJJgzxlHQ"
     },
     {
      "artist_ids": [
       "3h7RaVXBvdSNa7LXQtVYqH"
      ],
      "artists": "Armandinho",
-     "name": "Amor Vem Cá",
-     "uri": "spotify:track:5ZlQ2UarCS3c9yoVlgyWrn"
+     "name": "Casinha",
+     "uri": "spotify:track:5R2m3STpw8QAllKI8OuLR4"
     },
     {
      "artist_ids": [
@@ -735,6 +719,14 @@
      "artists": "Armandinho",
      "name": "Pescador",
      "uri": "spotify:track:5yQW46XPWdGqkX2PyMegLD"
+    },
+    {
+     "artist_ids": [
+      "3h7RaVXBvdSNa7LXQtVYqH"
+     ],
+     "artists": "Armandinho",
+     "name": "Outra Vida - Ao Vivo",
+     "uri": "spotify:track:0RgMbvZ5BJZeZeq62z6RhU"
     },
     {
      "artist_ids": [
@@ -765,14 +757,6 @@
       "3h7RaVXBvdSNa7LXQtVYqH"
      ],
      "artists": "Armandinho",
-     "name": "Ainda Gosto de Você",
-     "uri": "spotify:track:6iyMiQ8WIi5RCD9FsjUiLV"
-    },
-    {
-     "artist_ids": [
-      "3h7RaVXBvdSNa7LXQtVYqH"
-     ],
-     "artists": "Armandinho",
      "name": "Casa Do Sol",
      "uri": "spotify:track:00AMkgbeTKRbkfsZz3iBq9"
     },
@@ -781,8 +765,16 @@
       "3h7RaVXBvdSNa7LXQtVYqH"
      ],
      "artists": "Armandinho",
-     "name": "Outra Vida - Ao Vivo",
-     "uri": "spotify:track:0RgMbvZ5BJZeZeq62z6RhU"
+     "name": "Amor Vem Cá",
+     "uri": "spotify:track:5ZlQ2UarCS3c9yoVlgyWrn"
+    },
+    {
+     "artist_ids": [
+      "3h7RaVXBvdSNa7LXQtVYqH"
+     ],
+     "artists": "Armandinho",
+     "name": "Ainda Gosto de Você",
+     "uri": "spotify:track:6iyMiQ8WIi5RCD9FsjUiLV"
     }
    ]
   },
@@ -897,7 +889,7 @@
    ]
   },
   "bruno & barretto": {
-   "fetched": "2026-11-21T09:47:33+00:00",
+   "fetched": "2026-12-05T23:15:05+00:00",
    "name": "Bruno & Barretto",
    "tracks": [
     {
@@ -916,14 +908,6 @@
      "artists": "Bruno & Barretto, Dj Kevin",
      "name": "Lá Se Foi O Boi Com A Corda",
      "uri": "spotify:track:5e1kjkChbD6ltwaAjStADh"
-    },
-    {
-     "artist_ids": [
-      "70x9rYb58QCNNeNxuO3StS"
-     ],
-     "artists": "Bruno & Barretto",
-     "name": "Texana 37",
-     "uri": "spotify:track:6D0SGjUVUmu8Fp2y1QsFIK"
     },
     {
      "artist_ids": [
@@ -947,8 +931,33 @@
       "70x9rYb58QCNNeNxuO3StS"
      ],
      "artists": "Bruno & Barretto",
+     "name": "Texana 37",
+     "uri": "spotify:track:6D0SGjUVUmu8Fp2y1QsFIK"
+    },
+    {
+     "artist_ids": [
+      "70x9rYb58QCNNeNxuO3StS",
+      "2f88CSOFEgN0ATmxgXaCTb"
+     ],
+     "artists": "Bruno & Barretto, Marco Brasil Filho",
+     "name": "Bruto Memo",
+     "uri": "spotify:track:6yONKq2REQrijkNS6E5GhT"
+    },
+    {
+     "artist_ids": [
+      "70x9rYb58QCNNeNxuO3StS"
+     ],
+     "artists": "Bruno & Barretto",
      "name": "40 Graus de Amor - Ao Vivo",
      "uri": "spotify:track:2cWJmq9RNHy9T4xftqNZ0P"
+    },
+    {
+     "artist_ids": [
+      "70x9rYb58QCNNeNxuO3StS"
+     ],
+     "artists": "Bruno & Barretto",
+     "name": "Sextou Bonito",
+     "uri": "spotify:track:5cENEytG7rvG3dK7NayEo0"
     },
     {
      "artist_ids": [
@@ -965,33 +974,24 @@
       "70x9rYb58QCNNeNxuO3StS"
      ],
      "artists": "Bruno & Barretto",
+     "name": "Como Será o Amanhã",
+     "uri": "spotify:track:2RfM3cyMX8dD1ozJBk6qlf"
+    },
+    {
+     "artist_ids": [
+      "70x9rYb58QCNNeNxuO3StS"
+     ],
+     "artists": "Bruno & Barretto",
+     "name": "Lovenejo - Live",
+     "uri": "spotify:track:5mGLuvOu3XY68bP3xRi1T9"
+    },
+    {
+     "artist_ids": [
+      "70x9rYb58QCNNeNxuO3StS"
+     ],
+     "artists": "Bruno & Barretto",
      "name": "Os Cuiudo",
      "uri": "spotify:track:6EQUtJyljIVHLwZBlyvDAU"
-    },
-    {
-     "artist_ids": [
-      "70x9rYb58QCNNeNxuO3StS"
-     ],
-     "artists": "Bruno & Barretto",
-     "name": "Amor De Cana - Ao Vivo",
-     "uri": "spotify:track:0fZfE8LEbsQT8eLMxqJBRF"
-    },
-    {
-     "artist_ids": [
-      "70x9rYb58QCNNeNxuO3StS",
-      "2f88CSOFEgN0ATmxgXaCTb"
-     ],
-     "artists": "Bruno & Barretto, Marco Brasil Filho",
-     "name": "Bruto Memo",
-     "uri": "spotify:track:6yONKq2REQrijkNS6E5GhT"
-    },
-    {
-     "artist_ids": [
-      "70x9rYb58QCNNeNxuO3StS"
-     ],
-     "artists": "Bruno & Barretto",
-     "name": "Sextou Bonito",
-     "uri": "spotify:track:5cENEytG7rvG3dK7NayEo0"
     },
     {
      "artist_ids": [
@@ -1003,21 +1003,11 @@
     },
     {
      "artist_ids": [
-      "70x9rYb58QCNNeNxuO3StS",
-      "5kVgcCdPbeUwxBqWxi2Ktl"
+      "70x9rYb58QCNNeNxuO3StS"
      ],
-     "artists": "Bruno & Barretto, Luan Pereira",
-     "name": "Sistema Sertanejo",
-     "uri": "spotify:track:4ij4kSH4hf3qvg1JfT4xKT"
-    },
-    {
-     "artist_ids": [
-      "70x9rYb58QCNNeNxuO3StS",
-      "6WRpFyCGbRCFl3LGARktzd"
-     ],
-     "artists": "Bruno & Barretto, Dj Kevin",
-     "name": "Nesse Verão",
-     "uri": "spotify:track:6mjAHbrbkeYAJTE4B4kDsO"
+     "artists": "Bruno & Barretto",
+     "name": "Amor De Cana - Ao Vivo",
+     "uri": "spotify:track:0fZfE8LEbsQT8eLMxqJBRF"
     }
    ]
   },
@@ -2430,7 +2420,7 @@
    ]
   },
   "jorge & mateus": {
-   "fetched": "2026-11-21T09:47:33+00:00",
+   "fetched": "2026-12-05T23:15:05+00:00",
    "name": "Jorge & Mateus",
    "tracks": [
     {
@@ -2446,16 +2436,16 @@
       "1elUiq4X7pxej6FRlrEzjM"
      ],
      "artists": "Jorge & Mateus",
-     "name": "Logo Eu",
-     "uri": "spotify:track:2655xYZ347fG2N6OjkoMQ8"
+     "name": "Pra Sempre Com Você - Ao Vivo",
+     "uri": "spotify:track:2KGv51jgAz8OTjNPyRryfq"
     },
     {
      "artist_ids": [
       "1elUiq4X7pxej6FRlrEzjM"
      ],
      "artists": "Jorge & Mateus",
-     "name": "Pra Sempre Com Você - Ao Vivo",
-     "uri": "spotify:track:2KGv51jgAz8OTjNPyRryfq"
+     "name": "Logo Eu",
+     "uri": "spotify:track:2655xYZ347fG2N6OjkoMQ8"
     },
     {
      "artist_ids": [
@@ -2486,8 +2476,8 @@
       "1elUiq4X7pxej6FRlrEzjM"
      ],
      "artists": "Jorge & Mateus",
-     "name": "Pergunta Boba - Ao Vivo",
-     "uri": "spotify:track:36OBPVuz58hAsKxgLCKer6"
+     "name": "Calma",
+     "uri": "spotify:track:7evftBiobEwWOwfxiTnnKc"
     },
     {
      "artist_ids": [
@@ -2502,8 +2492,8 @@
       "1elUiq4X7pxej6FRlrEzjM"
      ],
      "artists": "Jorge & Mateus",
-     "name": "Calma",
-     "uri": "spotify:track:7evftBiobEwWOwfxiTnnKc"
+     "name": "Pergunta Boba - Ao Vivo",
+     "uri": "spotify:track:36OBPVuz58hAsKxgLCKer6"
     },
     {
      "artist_ids": [
@@ -2643,7 +2633,7 @@
    ]
   },
   "marcos & belutti": {
-   "fetched": "2026-11-21T09:47:33+00:00",
+   "fetched": "2026-12-05T23:15:05+00:00",
    "name": "Marcos & Belutti",
    "tracks": [
     {
@@ -2656,11 +2646,12 @@
     },
     {
      "artist_ids": [
-      "0NsJZ5PMjqghGDuMzY7CuT"
+      "0NsJZ5PMjqghGDuMzY7CuT",
+      "1AL2GKpmRrKXkYIcASuRFa"
      ],
-     "artists": "Marcos & Belutti",
-     "name": "Tão Feliz",
-     "uri": "spotify:track:7pSSPK28StDPjPYww81y1R"
+     "artists": "Marcos & Belutti, Wesley Safadão",
+     "name": "Aquele 1% (feat. Wesley Safadão)",
+     "uri": "spotify:track:3m8Ndnhd8u1VuSlu75hy7D"
     },
     {
      "artist_ids": [
@@ -2680,6 +2671,15 @@
     },
     {
      "artist_ids": [
+      "0NsJZ5PMjqghGDuMzY7CuT",
+      "1AL2GKpmRrKXkYIcASuRFa"
+     ],
+     "artists": "Marcos & Belutti, Wesley Safadão",
+     "name": "Aquele 1%",
+     "uri": "spotify:track:5CMtWJRI0MIlpJC3b3WmNj"
+    },
+    {
+     "artist_ids": [
       "0NsJZ5PMjqghGDuMzY7CuT"
      ],
      "artists": "Marcos & Belutti",
@@ -2691,17 +2691,16 @@
       "0NsJZ5PMjqghGDuMzY7CuT"
      ],
      "artists": "Marcos & Belutti",
-     "name": "Sonho de Todo Casal - Ao Vivo",
-     "uri": "spotify:track:4GUtj93QgJPOg44yWBgVhF"
+     "name": "Tão Feliz",
+     "uri": "spotify:track:7pSSPK28StDPjPYww81y1R"
     },
     {
      "artist_ids": [
-      "0NsJZ5PMjqghGDuMzY7CuT",
-      "1AL2GKpmRrKXkYIcASuRFa"
+      "0NsJZ5PMjqghGDuMzY7CuT"
      ],
-     "artists": "Marcos & Belutti, Wesley Safadão",
-     "name": "Aquele 1% (feat. Wesley Safadão)",
-     "uri": "spotify:track:3m8Ndnhd8u1VuSlu75hy7D"
+     "artists": "Marcos & Belutti",
+     "name": "Sonho de Todo Casal - Ao Vivo",
+     "uri": "spotify:track:4GUtj93QgJPOg44yWBgVhF"
     },
     {
      "artist_ids": [
@@ -2716,17 +2715,8 @@
       "0NsJZ5PMjqghGDuMzY7CuT"
      ],
      "artists": "Marcos & Belutti",
-     "name": "Pena Que Cê Já Namora",
-     "uri": "spotify:track:6yVrej2jLXqLiYRGWd3pfz"
-    },
-    {
-     "artist_ids": [
-      "0NsJZ5PMjqghGDuMzY7CuT",
-      "1AL2GKpmRrKXkYIcASuRFa"
-     ],
-     "artists": "Marcos & Belutti, Wesley Safadão",
-     "name": "Aquele 1%",
-     "uri": "spotify:track:5CMtWJRI0MIlpJC3b3WmNj"
+     "name": "Então Foge",
+     "uri": "spotify:track:36BXjbW6z8IBt2tqtBriq2"
     },
     {
      "artist_ids": [
@@ -2741,8 +2731,8 @@
       "0NsJZ5PMjqghGDuMzY7CuT"
      ],
      "artists": "Marcos & Belutti",
-     "name": "Então Foge",
-     "uri": "spotify:track:36BXjbW6z8IBt2tqtBriq2"
+     "name": "Eu Era - Ao Vivo",
+     "uri": "spotify:track:6iiALJOZ0zYqQ6CFTQPPGk"
     },
     {
      "artist_ids": [
@@ -2757,8 +2747,8 @@
       "0NsJZ5PMjqghGDuMzY7CuT"
      ],
      "artists": "Marcos & Belutti",
-     "name": "Eu Era - Ao Vivo",
-     "uri": "spotify:track:6iiALJOZ0zYqQ6CFTQPPGk"
+     "name": "Pena Que Cê Já Namora",
+     "uri": "spotify:track:6yVrej2jLXqLiYRGWd3pfz"
     }
    ]
   },
@@ -2888,7 +2878,7 @@
    ]
   },
   "melly": {
-   "fetched": "2026-11-21T09:47:33+00:00",
+   "fetched": "2026-12-05T23:15:05+00:00",
    "name": "Melly",
    "tracks": [
     {
@@ -2898,15 +2888,6 @@
      "artists": "Melly",
      "name": "Azul",
      "uri": "spotify:track:6FAabpbqQbU8B4k78oux1m"
-    },
-    {
-     "artist_ids": [
-      "7a7n9ka0Mnevq19mOU8tcW",
-      "2O6q06oNcmOIPg1qidSU3C"
-     ],
-     "artists": "Melly, Liniker",
-     "name": "ANA",
-     "uri": "spotify:track:7GOUnrow71w6FbKGwgjDLX"
     },
     {
      "artist_ids": [
@@ -2922,8 +2903,16 @@
       "2O6q06oNcmOIPg1qidSU3C"
      ],
      "artists": "Melly, Liniker",
-     "name": "10 Minutos",
-     "uri": "spotify:track:7exzjXAlIdaZN72iALsc5W"
+     "name": "ANA",
+     "uri": "spotify:track:7GOUnrow71w6FbKGwgjDLX"
+    },
+    {
+     "artist_ids": [
+      "7a7n9ka0Mnevq19mOU8tcW"
+     ],
+     "artists": "Melly",
+     "name": "Bandida",
+     "uri": "spotify:track:79jF94O5FmLfL8e9Lo7g0i"
     },
     {
      "artist_ids": [
@@ -2935,11 +2924,12 @@
     },
     {
      "artist_ids": [
-      "7a7n9ka0Mnevq19mOU8tcW"
+      "7a7n9ka0Mnevq19mOU8tcW",
+      "2O6q06oNcmOIPg1qidSU3C"
      ],
-     "artists": "Melly",
-     "name": "Despacha",
-     "uri": "spotify:track:5m4Ok5eGb7Igrw6d6G4fqr"
+     "artists": "Melly, Liniker",
+     "name": "10 Minutos",
+     "uri": "spotify:track:7exzjXAlIdaZN72iALsc5W"
     },
     {
      "artist_ids": [
@@ -3279,7 +3269,7 @@
    ]
   },
   "reginaldo rossi": {
-   "fetched": "2026-11-21T09:47:33+00:00",
+   "fetched": "2026-12-05T23:15:05+00:00",
    "name": "Reginaldo Rossi",
    "tracks": [
     {
@@ -3303,16 +3293,16 @@
       "6DYBkobQCkvav5GCnfqlcC"
      ],
      "artists": "Reginaldo Rossi",
-     "name": "As Quatro Estações",
-     "uri": "spotify:track:4DiVs7MeNuSds1qiSEBVpg"
+     "name": "A Raposa e as Uvas",
+     "uri": "spotify:track:0u8vLdKjqe63Lrs8bTw6ka"
     },
     {
      "artist_ids": [
       "6DYBkobQCkvav5GCnfqlcC"
      ],
      "artists": "Reginaldo Rossi",
-     "name": "A Raposa e as Uvas",
-     "uri": "spotify:track:0u8vLdKjqe63Lrs8bTw6ka"
+     "name": "As Quatro Estações",
+     "uri": "spotify:track:4DiVs7MeNuSds1qiSEBVpg"
     },
     {
      "artist_ids": [
@@ -3327,16 +3317,16 @@
       "6DYBkobQCkvav5GCnfqlcC"
      ],
      "artists": "Reginaldo Rossi",
-     "name": "Leviana",
-     "uri": "spotify:track:7xyl9nogYJsmt7Wfu4GXFc"
+     "name": "Mon Amour, Meu Bem, Ma Femme / Música Incidental: La Vie En Rose",
+     "uri": "spotify:track:2fZVfPQxLPyVzlOFoy8D5a"
     },
     {
      "artist_ids": [
       "6DYBkobQCkvav5GCnfqlcC"
      ],
      "artists": "Reginaldo Rossi",
-     "name": "Mon Amour, Meu Bem, Ma Femme / Música Incidental: La Vie En Rose",
-     "uri": "spotify:track:2fZVfPQxLPyVzlOFoy8D5a"
+     "name": "Leviana",
+     "uri": "spotify:track:7xyl9nogYJsmt7Wfu4GXFc"
     },
     {
      "artist_ids": [
@@ -3359,14 +3349,6 @@
       "6DYBkobQCkvav5GCnfqlcC"
      ],
      "artists": "Reginaldo Rossi",
-     "name": "A Volta",
-     "uri": "spotify:track:6rYEihsZ2vrPZQ0Sk34w1R"
-    },
-    {
-     "artist_ids": [
-      "6DYBkobQCkvav5GCnfqlcC"
-     ],
-     "artists": "Reginaldo Rossi",
      "name": "Garçon",
      "uri": "spotify:track:6aRwrXCd1wT7XkQoRw44i2"
     },
@@ -3375,16 +3357,16 @@
       "6DYBkobQCkvav5GCnfqlcC"
      ],
      "artists": "Reginaldo Rossi",
-     "name": "A Raposa E As Uvas",
-     "uri": "spotify:track:44tDMe7tQVuvDMPAVFesqG"
+     "name": "Amor, Amor, Amor",
+     "uri": "spotify:track:7h76l7sXK3y6Q5JPKlzmZn"
     },
     {
      "artist_ids": [
       "6DYBkobQCkvav5GCnfqlcC"
      ],
      "artists": "Reginaldo Rossi",
-     "name": "Amor, Amor, Amor",
-     "uri": "spotify:track:7h76l7sXK3y6Q5JPKlzmZn"
+     "name": "A Raposa E As Uvas",
+     "uri": "spotify:track:44tDMe7tQVuvDMPAVFesqG"
     },
     {
      "artist_ids": [
@@ -3401,11 +3383,19 @@
      "artists": "Reginaldo Rossi",
      "name": "Mon Amour, Meu Bem, Ma Femme / Música Incidental: La Vie En Rose",
      "uri": "spotify:track:0YBZgQ9O0GO0GM5eGkP3Pd"
+    },
+    {
+     "artist_ids": [
+      "6DYBkobQCkvav5GCnfqlcC"
+     ],
+     "artists": "Reginaldo Rossi",
+     "name": "Teu Olhar, Teu Andar",
+     "uri": "spotify:track:1IDzEcAmfElzO6BjS8P22Y"
     }
    ]
   },
   "seu jorge": {
-   "fetched": "2026-11-21T09:47:33+00:00",
+   "fetched": "2026-12-05T23:15:05+00:00",
    "name": "Seu Jorge",
    "tracks": [
     {
@@ -3413,16 +3403,16 @@
       "0i1s9WcIu0PrUvHzALgofo"
      ],
      "artists": "Seu Jorge",
-     "name": "Burguesinha",
-     "uri": "spotify:track:35Wfw6eyw39YpOp2lRH11c"
+     "name": "Felicidade",
+     "uri": "spotify:track:1Zq0RY1VUFXOyxU5QTOtxi"
     },
     {
      "artist_ids": [
       "0i1s9WcIu0PrUvHzALgofo"
      ],
      "artists": "Seu Jorge",
-     "name": "Felicidade",
-     "uri": "spotify:track:1Zq0RY1VUFXOyxU5QTOtxi"
+     "name": "Burguesinha",
+     "uri": "spotify:track:35Wfw6eyw39YpOp2lRH11c"
     },
     {
      "artist_ids": [
@@ -3445,16 +3435,16 @@
       "0i1s9WcIu0PrUvHzALgofo"
      ],
      "artists": "Seu Jorge",
-     "name": "Quem Não Quer Sou Eu",
-     "uri": "spotify:track:7sVg4RBtbPqVaRC0X63xAj"
+     "name": "Amiga da Minha Mulher",
+     "uri": "spotify:track:5nh2T9qvyXZCvVVYYESeRW"
     },
     {
      "artist_ids": [
       "0i1s9WcIu0PrUvHzALgofo"
      ],
      "artists": "Seu Jorge",
-     "name": "Amiga da Minha Mulher",
-     "uri": "spotify:track:5nh2T9qvyXZCvVVYYESeRW"
+     "name": "Quem Não Quer Sou Eu",
+     "uri": "spotify:track:7sVg4RBtbPqVaRC0X63xAj"
     },
     {
      "artist_ids": [
@@ -4191,17 +4181,9 @@
    ]
   },
   "wesley safadão": {
-   "fetched": "2026-11-21T09:47:33+00:00",
+   "fetched": "2026-12-05T23:15:05+00:00",
    "name": "Wesley Safadão",
    "tracks": [
-    {
-     "artist_ids": [
-      "1AL2GKpmRrKXkYIcASuRFa"
-     ],
-     "artists": "Wesley Safadão",
-     "name": "Ar Condicionado no 15 - Ao Vivo",
-     "uri": "spotify:track:59iqQY09BBJD3cSvojPsh0"
-    },
     {
      "artist_ids": [
       "1AL2GKpmRrKXkYIcASuRFa",
@@ -4210,6 +4192,22 @@
      "artists": "Wesley Safadão, Rey Vaqueiro",
      "name": "Displicente - Ao Vivo",
      "uri": "spotify:track:7cYwK2NkBOMpKs44d6HroI"
+    },
+    {
+     "artist_ids": [
+      "1AL2GKpmRrKXkYIcASuRFa"
+     ],
+     "artists": "Wesley Safadão",
+     "name": "Devagarinho",
+     "uri": "spotify:track:3ZvpLoyAxsL9wvlaeKi4qr"
+    },
+    {
+     "artist_ids": [
+      "1AL2GKpmRrKXkYIcASuRFa"
+     ],
+     "artists": "Wesley Safadão",
+     "name": "Vida de Barão",
+     "uri": "spotify:track:7eFxnmjtktDh2DuKQfiQ8G"
     },
     {
      "artist_ids": [
@@ -4222,55 +4220,75 @@
     },
     {
      "artist_ids": [
-      "1AL2GKpmRrKXkYIcASuRFa",
-      "5K8Rmjmf4RZFffz94EmBRt"
+      "1AL2GKpmRrKXkYIcASuRFa"
      ],
-     "artists": "Wesley Safadão, Zé Vaqueiro",
-     "name": "Quatro Semanas de Amor / Não Me Julgue / Do Meu Jeito - Ao Vivo",
-     "uri": "spotify:track:2epQhTaZrZOOvHEEXP0Hy2"
+     "artists": "Wesley Safadão",
+     "name": "Vai Toma",
+     "uri": "spotify:track:2VVZ5hwN2jOEs0pxukZBIu"
     },
     {
      "artist_ids": [
       "1AL2GKpmRrKXkYIcASuRFa"
      ],
      "artists": "Wesley Safadão",
-     "name": "Coração Machucado - Ao Vivo",
-     "uri": "spotify:track:4NSmJoSBSWpb9crI6wA5gT"
-    },
-    {
-     "artist_ids": [
-      "1AL2GKpmRrKXkYIcASuRFa",
-      "2Z0lRIqr997lIUiPtrpKCr"
-     ],
-     "artists": "Wesley Safadão, Matheus & Kauan",
-     "name": "Meu Coração Deu PT - Ao Vivo",
-     "uri": "spotify:track:4zHavHoLCNqqZQ8JVqPZa6"
+     "name": "Bicicletinha",
+     "uri": "spotify:track:7zcegdL8ppYgYnvd7RSGv2"
     },
     {
      "artist_ids": [
       "1AL2GKpmRrKXkYIcASuRFa"
      ],
      "artists": "Wesley Safadão",
-     "name": "Seis Cordas / Baião de Dois / Cavalo Lampião - Ao Vivo",
-     "uri": "spotify:track:0uAFGvNJOQMyB4UZN7qoIB"
+     "name": "Bota Bota",
+     "uri": "spotify:track:1bd3oJ6PKx1lxUhm4qzSTe"
     },
     {
      "artist_ids": [
-      "1AL2GKpmRrKXkYIcASuRFa",
-      "5K8Rmjmf4RZFffz94EmBRt"
+      "1AL2GKpmRrKXkYIcASuRFa"
      ],
-     "artists": "Wesley Safadão, Zé Vaqueiro",
-     "name": "Cê Volta - Ao Vivo",
-     "uri": "spotify:track:115Pqrml85HpHlylru3HLL"
+     "artists": "Wesley Safadão",
+     "name": "Mulherada na Lancha",
+     "uri": "spotify:track:6c05mlRBQ0dR1p2Ut2Wa78"
     },
     {
      "artist_ids": [
-      "1AL2GKpmRrKXkYIcASuRFa",
-      "0Il5vC8lqunSFNav4mMLxU"
+      "1AL2GKpmRrKXkYIcASuRFa"
      ],
-     "artists": "Wesley Safadão, Natanzinho Lima",
-     "name": "Laranjinha",
-     "uri": "spotify:track:4HrIZyZIqd7kqShDXEyN1n"
+     "artists": "Wesley Safadão",
+     "name": "Descendo e Rebolando",
+     "uri": "spotify:track:5OU3eSiFPydQh6S4kEjI41"
+    },
+    {
+     "artist_ids": [
+      "1AL2GKpmRrKXkYIcASuRFa"
+     ],
+     "artists": "Wesley Safadão",
+     "name": "Cara Bacana",
+     "uri": "spotify:track:15CDnWN5MrD4PJT7qY7hyY"
+    },
+    {
+     "artist_ids": [
+      "1AL2GKpmRrKXkYIcASuRFa"
+     ],
+     "artists": "Wesley Safadão",
+     "name": "Bolo Doido",
+     "uri": "spotify:track:0Bk9ReWjh0NHc33afH82OJ"
+    },
+    {
+     "artist_ids": [
+      "1AL2GKpmRrKXkYIcASuRFa"
+     ],
+     "artists": "Wesley Safadão",
+     "name": "Playzim",
+     "uri": "spotify:track:2ZxOaOBuUuE2ZLh3pshtgs"
+    },
+    {
+     "artist_ids": [
+      "1AL2GKpmRrKXkYIcASuRFa"
+     ],
+     "artists": "Wesley Safadão",
+     "name": "Subidinha",
+     "uri": "spotify:track:4ozxBjTBl7JqPd8t5WTPAh"
     }
    ]
   },

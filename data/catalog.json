@@ -271,16 +271,17 @@
    ]
   },
   "alexandre pires": {
-   "fetched": "2026-12-04T07:54:31+00:00",
+   "fetched": "2026-12-18T21:57:25+00:00",
    "name": "Alexandre Pires",
    "tracks": [
     {
      "artist_ids": [
-      "0Rrl4hJQjRAbGtiEwAqS5N"
+      "0Rrl4hJQjRAbGtiEwAqS5N",
+      "0hPar6ePAELiu9rYMdvMEo"
      ],
-     "artists": "Alexandre Pires",
-     "name": "Só por um Momento - Ao Vivo",
-     "uri": "spotify:track:3mYN35wSMxc0jBp4Qd6mSl"
+     "artists": "Alexandre Pires, Alcione",
+     "name": "Depois do Prazer (feat. Alcione) - Ao Vivo",
+     "uri": "spotify:track:0KqOyeYJxUn2M8HUtQhYjf"
     },
     {
      "artist_ids": [
@@ -301,20 +302,27 @@
     },
     {
      "artist_ids": [
-      "0Rrl4hJQjRAbGtiEwAqS5N",
-      "0hPar6ePAELiu9rYMdvMEo"
+      "0Rrl4hJQjRAbGtiEwAqS5N"
      ],
-     "artists": "Alexandre Pires, Alcione",
-     "name": "Depois do Prazer (feat. Alcione) - Ao Vivo",
-     "uri": "spotify:track:0KqOyeYJxUn2M8HUtQhYjf"
+     "artists": "Alexandre Pires",
+     "name": "Dessa Vez Eu Me Rendo - Ao Vivo",
+     "uri": "spotify:track:7o8mnlsmeJtCtOet7O0r0b"
     },
     {
      "artist_ids": [
       "0Rrl4hJQjRAbGtiEwAqS5N"
      ],
      "artists": "Alexandre Pires",
-     "name": "Dessa Vez Eu Me Rendo - Ao Vivo",
-     "uri": "spotify:track:7o8mnlsmeJtCtOet7O0r0b"
+     "name": "Tira Ela de Mim (Quitame Ese Hombre) - Ao Vivo",
+     "uri": "spotify:track:3hcmoYDFvM8Mgfe6TK1O32"
+    },
+    {
+     "artist_ids": [
+      "0Rrl4hJQjRAbGtiEwAqS5N"
+     ],
+     "artists": "Alexandre Pires",
+     "name": "Só por um Momento - Ao Vivo",
+     "uri": "spotify:track:3mYN35wSMxc0jBp4Qd6mSl"
     },
     {
      "artist_ids": [
@@ -329,14 +337,6 @@
       "0Rrl4hJQjRAbGtiEwAqS5N"
      ],
      "artists": "Alexandre Pires",
-     "name": "Essa Tal Liberdade - Ao Vivo",
-     "uri": "spotify:track:2QDSAsBeneqDnECPXyWAy7"
-    },
-    {
-     "artist_ids": [
-      "0Rrl4hJQjRAbGtiEwAqS5N"
-     ],
-     "artists": "Alexandre Pires",
      "name": "Eva Meu Amor (Everytime You Go Away) - Ao Vivo",
      "uri": "spotify:track:0ZEP84JczYVsAExYYkQqRm"
     },
@@ -345,8 +345,8 @@
       "0Rrl4hJQjRAbGtiEwAqS5N"
      ],
      "artists": "Alexandre Pires",
-     "name": "Sai da Minha Aba (Bicão) - Ao Vivo",
-     "uri": "spotify:track:5ItzCHDPJD6t0R6Jj7DIY2"
+     "name": "Brincar de Ser Feliz - Ao Vivo",
+     "uri": "spotify:track:3MbrVoy4ZJxDUnWgk58l2T"
     },
     {
      "artist_ids": [
@@ -361,8 +361,8 @@
       "0Rrl4hJQjRAbGtiEwAqS5N"
      ],
      "artists": "Alexandre Pires",
-     "name": "Eu Menti - Ao Vivo",
-     "uri": "spotify:track:20oJRGD2UinF4AHzIg1FSH"
+     "name": "Essa Tal Liberdade - Ao Vivo",
+     "uri": "spotify:track:2QDSAsBeneqDnECPXyWAy7"
     },
     {
      "artist_ids": [
@@ -377,16 +377,8 @@
       "0Rrl4hJQjRAbGtiEwAqS5N"
      ],
      "artists": "Alexandre Pires",
-     "name": "Mineirinho - Ao Vivo",
-     "uri": "spotify:track:6iSPVOmuzuZGIUWwgWK6Mq"
-    },
-    {
-     "artist_ids": [
-      "0Rrl4hJQjRAbGtiEwAqS5N"
-     ],
-     "artists": "Alexandre Pires",
-     "name": "Barulho do Foguete - Ao Vivo",
-     "uri": "spotify:track:6jNCqB68h5pKgOTUDcTZxQ"
+     "name": "Sai da Minha Aba (Bicão) - Ao Vivo",
+     "uri": "spotify:track:5ItzCHDPJD6t0R6Jj7DIY2"
     }
    ]
   },
@@ -1613,17 +1605,9 @@
    ]
   },
   "dilsinho": {
-   "fetched": "2026-12-04T07:54:31+00:00",
+   "fetched": "2026-12-18T21:57:25+00:00",
    "name": "Dilsinho",
    "tracks": [
-    {
-     "artist_ids": [
-      "4NUePmzDvCYqilXBFa91Hg"
-     ],
-     "artists": "Dilsinho",
-     "name": "Refém",
-     "uri": "spotify:track:4muZ1PUxmss4cVmYnpLrvs"
-    },
     {
      "artist_ids": [
       "4NUePmzDvCYqilXBFa91Hg"
@@ -1637,8 +1621,8 @@
       "4NUePmzDvCYqilXBFa91Hg"
      ],
      "artists": "Dilsinho",
-     "name": "Diferentão - Ao Vivo",
-     "uri": "spotify:track:3PLdcrfVesYKyTpS1EXsxO"
+     "name": "Trovão",
+     "uri": "spotify:track:2gy9EEj0AZv86vfbypDXbL"
     },
     {
      "artist_ids": [
@@ -1647,7 +1631,39 @@
      ],
      "artists": "Dilsinho, Sorriso Maroto",
      "name": "Mensagem Apagada",
-     "uri": "spotify:track:7xoW9ae2eFXgzw2JFkttmq"
+     "uri": "spotify:track:4719cXnXkrpudIi5rFUl6S"
+    },
+    {
+     "artist_ids": [
+      "4NUePmzDvCYqilXBFa91Hg"
+     ],
+     "artists": "Dilsinho",
+     "name": "Diferentão - Ao Vivo",
+     "uri": "spotify:track:3PLdcrfVesYKyTpS1EXsxO"
+    },
+    {
+     "artist_ids": [
+      "4NUePmzDvCYqilXBFa91Hg"
+     ],
+     "artists": "Dilsinho",
+     "name": "Refém (Ao Vivo)",
+     "uri": "spotify:track:5BMIDaf3Wa8xT19kRz5Otm"
+    },
+    {
+     "artist_ids": [
+      "4NUePmzDvCYqilXBFa91Hg"
+     ],
+     "artists": "Dilsinho",
+     "name": "Refém",
+     "uri": "spotify:track:4muZ1PUxmss4cVmYnpLrvs"
+    },
+    {
+     "artist_ids": [
+      "4NUePmzDvCYqilXBFa91Hg"
+     ],
+     "artists": "Dilsinho",
+     "name": "Tortura - Ao Vivo",
+     "uri": "spotify:track:0CR7xCXgBdErtTS68LtW5e"
     },
     {
      "artist_ids": [
@@ -1660,37 +1676,12 @@
     },
     {
      "artist_ids": [
-      "4NUePmzDvCYqilXBFa91Hg"
-     ],
-     "artists": "Dilsinho",
-     "name": "Tortura - Ao Vivo",
-     "uri": "spotify:track:0CR7xCXgBdErtTS68LtW5e"
-    },
-    {
-     "artist_ids": [
-      "4NUePmzDvCYqilXBFa91Hg"
-     ],
-     "artists": "Dilsinho",
-     "name": "Trovão",
-     "uri": "spotify:track:1q87J3ftrxGqKKSPXYqOhd"
-    },
-    {
-     "artist_ids": [
       "4NUePmzDvCYqilXBFa91Hg",
-      "4PzYKhC14sTJNEr0dzoo0d",
-      "0PMk31f9Log4ixwUUY40p6"
+      "1fUSLFr4WUBx7joEcGwpvG"
      ],
-     "artists": "Dilsinho, Luísa Sonza, Malibu",
-     "name": "Não Vai Embora",
-     "uri": "spotify:track:28atBekPVlTdnU4M9Z7udd"
-    },
-    {
-     "artist_ids": [
-      "4NUePmzDvCYqilXBFa91Hg"
-     ],
-     "artists": "Dilsinho",
-     "name": "Sou Pagodeiro (Love Yourself) - Ao Vivo",
-     "uri": "spotify:track:6sWrtSw5H8crwA6fR4dyFb"
+     "artists": "Dilsinho, Sorriso Maroto",
+     "name": "Mensagem Apagada",
+     "uri": "spotify:track:7xoW9ae2eFXgzw2JFkttmq"
     }
    ]
   },
@@ -1908,17 +1899,9 @@
    ]
   },
   "ferrugem": {
-   "fetched": "2026-12-04T07:54:31+00:00",
+   "fetched": "2026-12-18T21:57:25+00:00",
    "name": "Ferrugem",
    "tracks": [
-    {
-     "artist_ids": [
-      "5ZfBThYiIIhL7jHMG8gDB2"
-     ],
-     "artists": "Ferrugem",
-     "name": "Sinto sua falta - Ao vivo",
-     "uri": "spotify:track:3eWHUE5D5R19q7BvOX7NSJ"
-    },
     {
      "artist_ids": [
       "5ZfBThYiIIhL7jHMG8gDB2",
@@ -1941,16 +1924,24 @@
       "5ZfBThYiIIhL7jHMG8gDB2"
      ],
      "artists": "Ferrugem",
-     "name": "A Loba - Ao Vivo",
-     "uri": "spotify:track:6RZrbV2s3G70se4leATzTV"
+     "name": "Além da Cama - Ao Vivo",
+     "uri": "spotify:track:6VPqojnj9rfimR9NOwVnKZ"
     },
     {
      "artist_ids": [
       "5ZfBThYiIIhL7jHMG8gDB2"
      ],
      "artists": "Ferrugem",
-     "name": "Queda de Braço - Ao Vivo",
-     "uri": "spotify:track:2CsfSFVS0PrNip7l91oX6u"
+     "name": "O Que Eu Faço Amanhã - Ao Vivo",
+     "uri": "spotify:track:2RholJSxEimfDpUMw8bd5E"
+    },
+    {
+     "artist_ids": [
+      "5ZfBThYiIIhL7jHMG8gDB2"
+     ],
+     "artists": "Ferrugem",
+     "name": "Pra você acreditar - Ao vivo",
+     "uri": "spotify:track:5KNi9XFap48ry4puG7rvqv"
     },
     {
      "artist_ids": [
@@ -1970,12 +1961,27 @@
     },
     {
      "artist_ids": [
-      "5ZfBThYiIIhL7jHMG8gDB2",
-      "0hPar6ePAELiu9rYMdvMEo"
+      "5ZfBThYiIIhL7jHMG8gDB2"
      ],
-     "artists": "Ferrugem, Alcione",
-     "name": "Não Deixe O Samba Morrer - Ao Vivo",
-     "uri": "spotify:track:2XNU9P41u40jKT4IOm2xet"
+     "artists": "Ferrugem",
+     "name": "Sinto sua falta - Ao vivo",
+     "uri": "spotify:track:3eWHUE5D5R19q7BvOX7NSJ"
+    },
+    {
+     "artist_ids": [
+      "5ZfBThYiIIhL7jHMG8gDB2"
+     ],
+     "artists": "Ferrugem",
+     "name": "Você Me Vira A Cabeça (Me Tira do Sério) - Ao Vivo",
+     "uri": "spotify:track:4pJpTRmPtH2d5aLDfyx1wn"
+    },
+    {
+     "artist_ids": [
+      "5ZfBThYiIIhL7jHMG8gDB2"
+     ],
+     "artists": "Ferrugem",
+     "name": "Pirata e tesouro - Ao vivo",
+     "uri": "spotify:track:3Cabw7y9EoR68v7dBS76HQ"
     },
     {
      "artist_ids": [
@@ -1990,24 +1996,8 @@
       "5ZfBThYiIIhL7jHMG8gDB2"
      ],
      "artists": "Ferrugem",
-     "name": "Gostoso Veneno - Ao Vivo",
-     "uri": "spotify:track:4KEwD8wPgM6bSNKGd0e5Ni"
-    },
-    {
-     "artist_ids": [
-      "5ZfBThYiIIhL7jHMG8gDB2"
-     ],
-     "artists": "Ferrugem",
-     "name": "Pra você acreditar - Ao vivo",
-     "uri": "spotify:track:5KNi9XFap48ry4puG7rvqv"
-    },
-    {
-     "artist_ids": [
-      "5ZfBThYiIIhL7jHMG8gDB2"
-     ],
-     "artists": "Ferrugem",
-     "name": "Pirata e tesouro - Ao vivo",
-     "uri": "spotify:track:3Cabw7y9EoR68v7dBS76HQ"
+     "name": "Faz Uma Loucura Por Mim - Ao Vivo",
+     "uri": "spotify:track:23xP9M9L4j7Rxhr3HmXNs4"
     }
    ]
   },
@@ -2302,7 +2292,7 @@
    ]
   },
   "grupo menos é mais": {
-   "fetched": "2026-12-04T07:54:31+00:00",
+   "fetched": "2026-12-18T21:57:25+00:00",
    "name": "Grupo Menos É Mais",
    "tracks": [
     {
@@ -2313,15 +2303,6 @@
      "artists": "Grupo Menos É Mais, Simone Mendes",
      "name": "P do Pecado - Ao Vivo",
      "uri": "spotify:track:7EknynLJTt9YMm1HL37s5D"
-    },
-    {
-     "artist_ids": [
-      "6vTqEFbTtTRJsuIpzZgjxi",
-      "37mqXU98U5GmH5ZDtlHM1c"
-     ],
-     "artists": "Grupo Menos É Mais, Matheus Fernandes",
-     "name": "Lapada Dela - Ao Vivo",
-     "uri": "spotify:track:4f0aDk7HX37SfzerfznYlr"
     },
     {
      "artist_ids": [
@@ -2343,11 +2324,12 @@
     },
     {
      "artist_ids": [
-      "6vTqEFbTtTRJsuIpzZgjxi"
+      "6vTqEFbTtTRJsuIpzZgjxi",
+      "2eK9gcJQ6uqVvJL63dnOM3"
      ],
-     "artists": "Grupo Menos É Mais",
-     "name": "Champanhe - Ao Vivo",
-     "uri": "spotify:track:5v747rXdm2NzkchPoMjb2U"
+     "artists": "Grupo Menos É Mais, Simone Mendes",
+     "name": "P do Pecado - Ao Vivo",
+     "uri": "spotify:track:38Ps9Kui6qJjpVqdBOfN5M"
     },
     {
      "artist_ids": [
@@ -2359,6 +2341,23 @@
     },
     {
      "artist_ids": [
+      "6vTqEFbTtTRJsuIpzZgjxi",
+      "37mqXU98U5GmH5ZDtlHM1c"
+     ],
+     "artists": "Grupo Menos É Mais, Matheus Fernandes",
+     "name": "Lapada Dela - Ao Vivo",
+     "uri": "spotify:track:4f0aDk7HX37SfzerfznYlr"
+    },
+    {
+     "artist_ids": [
+      "6vTqEFbTtTRJsuIpzZgjxi"
+     ],
+     "artists": "Grupo Menos É Mais",
+     "name": "Pela Última Vez - Ao Vivo",
+     "uri": "spotify:track:3r7VAN1sryly0UOZRs0kie"
+    },
+    {
+     "artist_ids": [
       "6vTqEFbTtTRJsuIpzZgjxi"
      ],
      "artists": "Grupo Menos É Mais",
@@ -2367,21 +2366,19 @@
     },
     {
      "artist_ids": [
-      "6vTqEFbTtTRJsuIpzZgjxi",
-      "2eK9gcJQ6uqVvJL63dnOM3"
+      "6vTqEFbTtTRJsuIpzZgjxi"
      ],
-     "artists": "Grupo Menos É Mais, Simone Mendes",
-     "name": "P do Pecado - Ao Vivo",
-     "uri": "spotify:track:38Ps9Kui6qJjpVqdBOfN5M"
+     "artists": "Grupo Menos É Mais",
+     "name": "Seu B.O - Ao Vivo",
+     "uri": "spotify:track:6mee2iBmLCPbkBy9HufckT"
     },
     {
      "artist_ids": [
-      "6vTqEFbTtTRJsuIpzZgjxi",
-      "1SXhEXzOTF7YeuQX59m7pT"
+      "6vTqEFbTtTRJsuIpzZgjxi"
      ],
-     "artists": "Grupo Menos É Mais, NATTAN",
-     "name": "Pela Última Vez - Ao Vivo",
-     "uri": "spotify:track:4bxyHku6rNffRealVxu30p"
+     "artists": "Grupo Menos É Mais",
+     "name": "Champanhe - Ao Vivo",
+     "uri": "spotify:track:5v747rXdm2NzkchPoMjb2U"
     },
     {
      "artist_ids": [
@@ -2389,33 +2386,31 @@
      ],
      "artists": "Grupo Menos É Mais",
      "name": "Brinda Aê - Ao Vivo",
-     "uri": "spotify:track:03Xt1TTim0FhR5fS48DLhE"
+     "uri": "spotify:track:78SHt0JMVevAqUKOnFLBn1"
     },
     {
      "artist_ids": [
       "6vTqEFbTtTRJsuIpzZgjxi"
      ],
      "artists": "Grupo Menos É Mais",
-     "name": "Página de Amigos / Inevitável / Flor - Ao Vivo",
-     "uri": "spotify:track:0Irmfs9y37hrHDl88DlWHV"
+     "name": "Aquele Lugar - Ao Vivo",
+     "uri": "spotify:track:4qqtVk7lKr7YlOiTeqhYX9"
     },
     {
      "artist_ids": [
-      "6vTqEFbTtTRJsuIpzZgjxi",
-      "2uOlKKhuUUWlTITCYYUuIK"
+      "6vTqEFbTtTRJsuIpzZgjxi"
      ],
-     "artists": "Grupo Menos É Mais, Pablo",
-     "name": "Saudade Inconveniente - Ao Vivo",
-     "uri": "spotify:track:4cpCxymnRFo8fn9PF56zbK"
+     "artists": "Grupo Menos É Mais",
+     "name": "Vai Me Dando Corda - Ao Vivo",
+     "uri": "spotify:track:4DCClzSsJRc4IsoWwxWvoo"
     },
     {
      "artist_ids": [
-      "6vTqEFbTtTRJsuIpzZgjxi",
-      "1SXhEXzOTF7YeuQX59m7pT"
+      "6vTqEFbTtTRJsuIpzZgjxi"
      ],
-     "artists": "Grupo Menos É Mais, NATTAN",
-     "name": "Pela Última Vez - Ao Vivo",
-     "uri": "spotify:track:6B7ot6Wlqf7zt3FCkYl2FJ"
+     "artists": "Grupo Menos É Mais",
+     "name": "Pagando Mal Com Mal - Ao Vivo",
+     "uri": "spotify:track:5UeQV07tm0TK41ZDIytG5C"
     }
    ]
   },
@@ -2951,9 +2946,17 @@
    ]
   },
   "os travessos": {
-   "fetched": "2026-12-04T07:54:31+00:00",
+   "fetched": "2026-12-18T21:57:25+00:00",
    "name": "Os Travessos",
    "tracks": [
+    {
+     "artist_ids": [
+      "3RpJ23sQA3B70ZgSnT2Vxr"
+     ],
+     "artists": "Os Travessos",
+     "name": "Tô te filmando (Sorria)",
+     "uri": "spotify:track:3Oi1rRW0QdWsE7SGATTE2z"
+    },
     {
      "artist_ids": [
       "3RpJ23sQA3B70ZgSnT2Vxr"
@@ -2983,14 +2986,6 @@
       "3RpJ23sQA3B70ZgSnT2Vxr"
      ],
      "artists": "Os Travessos",
-     "name": "Tô te filmando (Sorria)",
-     "uri": "spotify:track:3Oi1rRW0QdWsE7SGATTE2z"
-    },
-    {
-     "artist_ids": [
-      "3RpJ23sQA3B70ZgSnT2Vxr"
-     ],
-     "artists": "Os Travessos",
      "name": "Sonhos e Planos (Sou Eu)",
      "uri": "spotify:track:3qWjTdtTYBVQTQiibR3TW5"
     },
@@ -2999,16 +2994,16 @@
       "3RpJ23sQA3B70ZgSnT2Vxr"
      ],
      "artists": "Os Travessos",
-     "name": "Um dia pra nós dois",
-     "uri": "spotify:track:6zkuZPoFUINPwfl0llKhwX"
+     "name": "Quando a Gente Ama",
+     "uri": "spotify:track:2BHrCF2e44gkaQ4HDOb41d"
     },
     {
      "artist_ids": [
       "3RpJ23sQA3B70ZgSnT2Vxr"
      ],
      "artists": "Os Travessos",
-     "name": "Quando a Gente Ama",
-     "uri": "spotify:track:2BHrCF2e44gkaQ4HDOb41d"
+     "name": "Um dia pra nós dois",
+     "uri": "spotify:track:6zkuZPoFUINPwfl0llKhwX"
     },
     {
      "artist_ids": [
@@ -3039,16 +3034,16 @@
       "3RpJ23sQA3B70ZgSnT2Vxr"
      ],
      "artists": "Os Travessos",
-     "name": "Vou te procurar",
-     "uri": "spotify:track:4EfuV1AfSwisgxyXLG8vaT"
+     "name": "Quer me machucar",
+     "uri": "spotify:track:5e51nvrsLrXYWvKoCzwBJR"
     },
     {
      "artist_ids": [
       "3RpJ23sQA3B70ZgSnT2Vxr"
      ],
      "artists": "Os Travessos",
-     "name": "Vou Te Procurar / Distância - Ao Vivo",
-     "uri": "spotify:track:16IvIPcnbESJF6NxyqetpU"
+     "name": "Vou te procurar",
+     "uri": "spotify:track:4EfuV1AfSwisgxyXLG8vaT"
     },
     {
      "artist_ids": [
@@ -3063,21 +3058,21 @@
       "3RpJ23sQA3B70ZgSnT2Vxr"
      ],
      "artists": "Os Travessos",
-     "name": "Tô com saudade",
-     "uri": "spotify:track:30gkv0z2VuVLhbZV08aBwB"
+     "name": "Vou Te Procurar / Distância - Ao Vivo",
+     "uri": "spotify:track:16IvIPcnbESJF6NxyqetpU"
     },
     {
      "artist_ids": [
       "3RpJ23sQA3B70ZgSnT2Vxr"
      ],
      "artists": "Os Travessos",
-     "name": "Tú Mandas no Meu Coração - Ao Vivo",
-     "uri": "spotify:track:0sxQqk9iC8OX1YaSnb4BK0"
+     "name": "Tô com saudade",
+     "uri": "spotify:track:30gkv0z2VuVLhbZV08aBwB"
     }
    ]
   },
   "pixote": {
-   "fetched": "2026-12-04T07:54:31+00:00",
+   "fetched": "2026-12-18T21:57:25+00:00",
    "name": "Pixote",
    "tracks": [
     {
@@ -3130,20 +3125,20 @@
     },
     {
      "artist_ids": [
-      "0ciLF0bOuu2BhqzCEZgHoB"
-     ],
-     "artists": "Pixote",
-     "name": "Coração e Cadeado",
-     "uri": "spotify:track:1wAVmlw4xUyXaP0xjfyP4T"
-    },
-    {
-     "artist_ids": [
       "0ciLF0bOuu2BhqzCEZgHoB",
       "0vLuOi2k62sHujIfplInlK"
      ],
      "artists": "Pixote, Hungria",
      "name": "Amor e Fé - Ao Vivo",
      "uri": "spotify:track:4unCW9GLKNYT1h7fScPKtZ"
+    },
+    {
+     "artist_ids": [
+      "0ciLF0bOuu2BhqzCEZgHoB"
+     ],
+     "artists": "Pixote",
+     "name": "Coração e Cadeado",
+     "uri": "spotify:track:1wAVmlw4xUyXaP0xjfyP4T"
     },
     {
      "artist_ids": [
@@ -3158,8 +3153,8 @@
       "0ciLF0bOuu2BhqzCEZgHoB"
      ],
      "artists": "Pixote",
-     "name": "No Meio do Processo",
-     "uri": "spotify:track:6pw2ei7ObjKYvV52Dgf48g"
+     "name": "Nem de Graça / Saudade Arregaça - Ao Vivo",
+     "uri": "spotify:track:141xCZ6pvh4ymCsQkOFX80"
     },
     {
      "artist_ids": [
@@ -3174,21 +3169,13 @@
       "0ciLF0bOuu2BhqzCEZgHoB"
      ],
      "artists": "Pixote",
-     "name": "Coisas do Amor (Fã de Carteirinha) / Você Pode - Ao Vivo",
-     "uri": "spotify:track:2Fj8K3IROlXO1xp6Y6Vtu2"
-    },
-    {
-     "artist_ids": [
-      "0ciLF0bOuu2BhqzCEZgHoB"
-     ],
-     "artists": "Pixote",
-     "name": "Nem de Graça / Saudade Arregaça - Ao Vivo",
-     "uri": "spotify:track:141xCZ6pvh4ymCsQkOFX80"
+     "name": "No Meio do Processo",
+     "uri": "spotify:track:6pw2ei7ObjKYvV52Dgf48g"
     }
    ]
   },
   "péricles": {
-   "fetched": "2026-12-04T07:54:31+00:00",
+   "fetched": "2026-12-18T21:57:25+00:00",
    "name": "Péricles",
    "tracks": [
     {
@@ -3217,20 +3204,20 @@
     },
     {
      "artist_ids": [
-      "6gEzJZrbm0F4ihvE9iXR9z"
-     ],
-     "artists": "Péricles",
-     "name": "Melhor Eu Ir",
-     "uri": "spotify:track:5d45BOkZaOnusIg9OBGjBC"
-    },
-    {
-     "artist_ids": [
       "6gEzJZrbm0F4ihvE9iXR9z",
       "5ZfBThYiIIhL7jHMG8gDB2"
      ],
      "artists": "Péricles, Ferrugem",
      "name": "A Carta - Ao Vivo",
      "uri": "spotify:track:7qnT0QXf6kBcoIzcSTeOsb"
+    },
+    {
+     "artist_ids": [
+      "6gEzJZrbm0F4ihvE9iXR9z"
+     ],
+     "artists": "Péricles",
+     "name": "Melhor Eu Ir",
+     "uri": "spotify:track:5d45BOkZaOnusIg9OBGjBC"
     },
     {
      "artist_ids": [
@@ -3474,7 +3461,7 @@
    ]
   },
   "sorriso maroto": {
-   "fetched": "2026-12-04T07:54:31+00:00",
+   "fetched": "2026-12-18T21:57:25+00:00",
    "name": "Sorriso Maroto",
    "tracks": [
     {
@@ -3489,16 +3476,6 @@
     {
      "artist_ids": [
       "1fUSLFr4WUBx7joEcGwpvG",
-      "3CDoRporvSjdzTrm99a3gi",
-      "7hLjkyL9Pz9xtQNahzJZki"
-     ],
-     "artists": "Sorriso Maroto, LUDMILLA, Belo",
-     "name": "Ainda Gosto de Você / Já Era - Ao Vivo",
-     "uri": "spotify:track:06WkQibI8OhOLjDxIRKu5B"
-    },
-    {
-     "artist_ids": [
-      "1fUSLFr4WUBx7joEcGwpvG",
       "6gEzJZrbm0F4ihvE9iXR9z",
       "5ZfBThYiIIhL7jHMG8gDB2"
      ],
@@ -3509,22 +3486,12 @@
     {
      "artist_ids": [
       "1fUSLFr4WUBx7joEcGwpvG",
-      "6gEzJZrbm0F4ihvE9iXR9z",
-      "5ZfBThYiIIhL7jHMG8gDB2"
+      "3CDoRporvSjdzTrm99a3gi",
+      "7hLjkyL9Pz9xtQNahzJZki"
      ],
-     "artists": "Sorriso Maroto, Péricles, Ferrugem",
-     "name": "Brigas Por Nada / 1 Metro e 65 - Ao Vivo",
-     "uri": "spotify:track:6ZXA3cg83xY4It7mQqil8w"
-    },
-    {
-     "artist_ids": [
-      "1fUSLFr4WUBx7joEcGwpvG",
-      "5ZfBThYiIIhL7jHMG8gDB2",
-      "66aYJzbeqXd9LyYc1qppzy"
-     ],
-     "artists": "Sorriso Maroto, Ferrugem, Grupo Benzadeus",
-     "name": "Perdas e Danos - Ao Vivo",
-     "uri": "spotify:track:4PnEGuadJd0PKDO7GDXBqH"
+     "artists": "Sorriso Maroto, LUDMILLA, Belo",
+     "name": "Ainda Gosto de Você / Já Era - Ao Vivo",
+     "uri": "spotify:track:06WkQibI8OhOLjDxIRKu5B"
     },
     {
      "artist_ids": [
@@ -3537,11 +3504,13 @@
     },
     {
      "artist_ids": [
-      "1fUSLFr4WUBx7joEcGwpvG"
+      "1fUSLFr4WUBx7joEcGwpvG",
+      "5ZfBThYiIIhL7jHMG8gDB2",
+      "66aYJzbeqXd9LyYc1qppzy"
      ],
-     "artists": "Sorriso Maroto",
-     "name": "1 Metro e 65 - Ao Vivo",
-     "uri": "spotify:track:2yhtzzLeMc3t0LgtlZMgS8"
+     "artists": "Sorriso Maroto, Ferrugem, Grupo Benzadeus",
+     "name": "Perdas e Danos - Ao Vivo",
+     "uri": "spotify:track:4PnEGuadJd0PKDO7GDXBqH"
     },
     {
      "artist_ids": [
@@ -3558,24 +3527,45 @@
       "1fUSLFr4WUBx7joEcGwpvG"
      ],
      "artists": "Sorriso Maroto",
-     "name": "A Primeira Namorada - Ao Vivo",
-     "uri": "spotify:track:2YGWqGwDmlwVfK2sxt11uV"
-    },
-    {
-     "artist_ids": [
-      "1fUSLFr4WUBx7joEcGwpvG"
-     ],
-     "artists": "Sorriso Maroto",
-     "name": "Clichê - Live",
-     "uri": "spotify:track:0M7LoALTZfLKdZswb70qBL"
-    },
-    {
-     "artist_ids": [
-      "1fUSLFr4WUBx7joEcGwpvG"
-     ],
-     "artists": "Sorriso Maroto",
      "name": "80 Anos - Ao Vivo",
-     "uri": "spotify:track:456jHlePrLkYsOlzG0tnHr"
+     "uri": "spotify:track:54SGSwfAlPUNgubzUgOtlO"
+    },
+    {
+     "artist_ids": [
+      "1fUSLFr4WUBx7joEcGwpvG"
+     ],
+     "artists": "Sorriso Maroto",
+     "name": "1 Metro e 65 - Ao Vivo",
+     "uri": "spotify:track:2yhtzzLeMc3t0LgtlZMgS8"
+    },
+    {
+     "artist_ids": [
+      "1fUSLFr4WUBx7joEcGwpvG",
+      "6gEzJZrbm0F4ihvE9iXR9z",
+      "5ZfBThYiIIhL7jHMG8gDB2"
+     ],
+     "artists": "Sorriso Maroto, Péricles, Ferrugem",
+     "name": "Brigas Por Nada / 1 Metro e 65 - Ao Vivo",
+     "uri": "spotify:track:6ZXA3cg83xY4It7mQqil8w"
+    },
+    {
+     "artist_ids": [
+      "1fUSLFr4WUBx7joEcGwpvG",
+      "0Rrl4hJQjRAbGtiEwAqS5N"
+     ],
+     "artists": "Sorriso Maroto, Alexandre Pires",
+     "name": "Quando é Amor / Dói Demais / Depois do Prazer - Ao Vivo",
+     "uri": "spotify:track:5Z3nYnkjzQ2SMbJRKwMwq7"
+    },
+    {
+     "artist_ids": [
+      "1fUSLFr4WUBx7joEcGwpvG",
+      "3CDoRporvSjdzTrm99a3gi",
+      "39VceBo0jXir85LCeAmAIs"
+     ],
+     "artists": "Sorriso Maroto, LUDMILLA, Kamisa 10",
+     "name": "Não Mereço Ser Amante - Ao Vivo",
+     "uri": "spotify:track:3WLEG0OetchuCOBBUShDQS"
     }
    ]
   },
@@ -3698,9 +3688,17 @@
    ]
   },
   "só pra contrariar": {
-   "fetched": "2026-12-04T07:54:31+00:00",
+   "fetched": "2026-12-18T21:57:25+00:00",
    "name": "Só Pra Contrariar",
    "tracks": [
+    {
+     "artist_ids": [
+      "2B8HcBRTizIsSPryM46Sb1"
+     ],
+     "artists": "Só Pra Contrariar",
+     "name": "Sai da Minha Aba (Bicão)",
+     "uri": "spotify:track:6J3qaPdoEWO6fjQxoXRt1K"
+    },
     {
      "artist_ids": [
       "2B8HcBRTizIsSPryM46Sb1"
@@ -3722,14 +3720,6 @@
       "2B8HcBRTizIsSPryM46Sb1"
      ],
      "artists": "Só Pra Contrariar",
-     "name": "Essa Tal Liberdade",
-     "uri": "spotify:track:3EjxAbEOH28icEK1ZFOUSh"
-    },
-    {
-     "artist_ids": [
-      "2B8HcBRTizIsSPryM46Sb1"
-     ],
-     "artists": "Só Pra Contrariar",
      "name": "Depois do Prazer",
      "uri": "spotify:track:3R0fWjRyx1GN4rFDirZZlC"
     },
@@ -3738,8 +3728,25 @@
       "2B8HcBRTizIsSPryM46Sb1"
      ],
      "artists": "Só Pra Contrariar",
-     "name": "Que Se Chama Amor",
-     "uri": "spotify:track:3q8U4Q7zDxLPSsx8upRq1Z"
+     "name": "Essa Tal Liberdade",
+     "uri": "spotify:track:3EjxAbEOH28icEK1ZFOUSh"
+    },
+    {
+     "artist_ids": [
+      "2B8HcBRTizIsSPryM46Sb1",
+      "60iOwdF3A0p4pAwgUXMaWU"
+     ],
+     "artists": "Só Pra Contrariar, Fábio Jr.",
+     "name": "Essa Tal Liberdade (feat. Fábio Jr.) - Acústico",
+     "uri": "spotify:track:4DSZOIEG0TdvI6jFUN1cvn"
+    },
+    {
+     "artist_ids": [
+      "2B8HcBRTizIsSPryM46Sb1"
+     ],
+     "artists": "Só Pra Contrariar",
+     "name": "Você Virou Saudade",
+     "uri": "spotify:track:1CJ6dBpfeA5P6kjHDdk33I"
     },
     {
      "artist_ids": [
@@ -3762,22 +3769,6 @@
       "2B8HcBRTizIsSPryM46Sb1"
      ],
      "artists": "Só Pra Contrariar",
-     "name": "Você Virou Saudade",
-     "uri": "spotify:track:1CJ6dBpfeA5P6kjHDdk33I"
-    },
-    {
-     "artist_ids": [
-      "2B8HcBRTizIsSPryM46Sb1"
-     ],
-     "artists": "Só Pra Contrariar",
-     "name": "Mineirinho",
-     "uri": "spotify:track:0sRAXMfrDR9eg5jgMyjp6P"
-    },
-    {
-     "artist_ids": [
-      "2B8HcBRTizIsSPryM46Sb1"
-     ],
-     "artists": "Só Pra Contrariar",
      "name": "Mineirinho",
      "uri": "spotify:track:4kPTeexIB0BxP3bDeMqbel"
     },
@@ -3794,21 +3785,29 @@
       "2B8HcBRTizIsSPryM46Sb1"
      ],
      "artists": "Só Pra Contrariar",
-     "name": "Que Se Chama Amor - Ao Vivo",
-     "uri": "spotify:track:3wREisWcvPJj6rSQdh44Tr"
+     "name": "Depois do Prazer / Essa Tal Liberdade / Encerramento - Ao Vivo",
+     "uri": "spotify:track:3UHKTBxEAf8tcKfKG2jKCS"
     },
     {
      "artist_ids": [
       "2B8HcBRTizIsSPryM46Sb1"
      ],
      "artists": "Só Pra Contrariar",
-     "name": "Depois do Prazer / Essa Tal Liberdade / Encerramento - Ao Vivo",
-     "uri": "spotify:track:3UHKTBxEAf8tcKfKG2jKCS"
+     "name": "Mineirinho",
+     "uri": "spotify:track:0sRAXMfrDR9eg5jgMyjp6P"
+    },
+    {
+     "artist_ids": [
+      "2B8HcBRTizIsSPryM46Sb1"
+     ],
+     "artists": "Só Pra Contrariar",
+     "name": "Que Se Chama Amor",
+     "uri": "spotify:track:3q8U4Q7zDxLPSsx8upRq1Z"
     }
    ]
   },
   "thiaguinho": {
-   "fetched": "2026-12-04T07:54:31+00:00",
+   "fetched": "2026-12-18T21:57:25+00:00",
    "name": "Thiaguinho",
    "tracks": [
     {
@@ -3816,8 +3815,8 @@
       "1vppDmG3i5sXf3DJzrK4T1"
      ],
      "artists": "Thiaguinho",
-     "name": "Caixa Postal - Ao Vivo",
-     "uri": "spotify:track:72jA1tDosuqZClsbaw9hve"
+     "name": "Falta Você",
+     "uri": "spotify:track:05yhrGXwNTfZbpNR2Lc8qS"
     },
     {
      "artist_ids": [
@@ -3827,14 +3826,6 @@
      "artists": "Thiaguinho, Sorriso Maroto",
      "name": "Como Nunca Amei Ninguém / Por Tão Pouco - Ao Vivo",
      "uri": "spotify:track:7HS03vpAYoQuZxeXSpzGbM"
-    },
-    {
-     "artist_ids": [
-      "1vppDmG3i5sXf3DJzrK4T1"
-     ],
-     "artists": "Thiaguinho",
-     "name": "Falta Você",
-     "uri": "spotify:track:05yhrGXwNTfZbpNR2Lc8qS"
     },
     {
      "artist_ids": [
@@ -3857,24 +3848,16 @@
       "1vppDmG3i5sXf3DJzrK4T1"
      ],
      "artists": "Thiaguinho",
+     "name": "Caixa Postal - Ao Vivo",
+     "uri": "spotify:track:72jA1tDosuqZClsbaw9hve"
+    },
+    {
+     "artist_ids": [
+      "1vppDmG3i5sXf3DJzrK4T1"
+     ],
+     "artists": "Thiaguinho",
      "name": "Reinventar / A Carta - Ao Vivo",
      "uri": "spotify:track:7b8rDZCjKpTkS1sGjbktFx"
-    },
-    {
-     "artist_ids": [
-      "1vppDmG3i5sXf3DJzrK4T1"
-     ],
-     "artists": "Thiaguinho",
-     "name": "Buquê De Flores - Ao Vivo",
-     "uri": "spotify:track:6UXcutdDzSN7qkthFJ1C3Y"
-    },
-    {
-     "artist_ids": [
-      "1vppDmG3i5sXf3DJzrK4T1"
-     ],
-     "artists": "Thiaguinho",
-     "name": "Sou O Cara Pra Você - Ao Vivo",
-     "uri": "spotify:track:0a7N1MGv0uwjxVNlHF2d74"
     },
     {
      "artist_ids": [
@@ -3884,6 +3867,14 @@
      "artists": "Thiaguinho, Billy SP",
      "name": "Em Busca Da Minha Sorte - Ao Vivo",
      "uri": "spotify:track:5cwtADIfwSm2FDwKqUMwL9"
+    },
+    {
+     "artist_ids": [
+      "1vppDmG3i5sXf3DJzrK4T1"
+     ],
+     "artists": "Thiaguinho",
+     "name": "Buquê De Flores - Ao Vivo",
+     "uri": "spotify:track:6UXcutdDzSN7qkthFJ1C3Y"
     },
     {
      "artist_ids": [
@@ -3899,8 +3890,8 @@
       "1vppDmG3i5sXf3DJzrK4T1"
      ],
      "artists": "Thiaguinho",
-     "name": "Pela Vida Inteira / Vergonha Na Cara - Ao Vivo",
-     "uri": "spotify:track:2sC9NcBWmZX2gt3gM0ZEmo"
+     "name": "Sou O Cara Pra Você - Ao Vivo",
+     "uri": "spotify:track:0a7N1MGv0uwjxVNlHF2d74"
     },
     {
      "artist_ids": [
@@ -3909,14 +3900,6 @@
      "artists": "Thiaguinho",
      "name": "Preciso Desse Mel / Brilho No Olhar - Ao Vivo",
      "uri": "spotify:track:1KpkFKDtjh2n618Gr4UAIA"
-    },
-    {
-     "artist_ids": [
-      "1vppDmG3i5sXf3DJzrK4T1"
-     ],
-     "artists": "Thiaguinho",
-     "name": "Deixa Tudo Como Tá - Ao Vivo",
-     "uri": "spotify:track:0abrd2vT2W3JZBDNezUY7r"
     },
     {
      "artist_ids": [
@@ -3932,13 +3915,29 @@
       "1vppDmG3i5sXf3DJzrK4T1"
      ],
      "artists": "Thiaguinho",
-     "name": "Ponto Fraco - Ao Vivo",
-     "uri": "spotify:track:0KkZFQSvZrTL1zU3cX8Z7e"
+     "name": "Pela Vida Inteira / Vergonha Na Cara - Ao Vivo",
+     "uri": "spotify:track:2sC9NcBWmZX2gt3gM0ZEmo"
+    },
+    {
+     "artist_ids": [
+      "1vppDmG3i5sXf3DJzrK4T1"
+     ],
+     "artists": "Thiaguinho",
+     "name": "Patricinha Do Olho Azul / Corpo Nú - Ao Vivo",
+     "uri": "spotify:track:3qojJfMa2p3TAs4IB4x5Ym"
+    },
+    {
+     "artist_ids": [
+      "1vppDmG3i5sXf3DJzrK4T1"
+     ],
+     "artists": "Thiaguinho",
+     "name": "Pot-Pourri: Amizade É Tudo / Canção da América",
+     "uri": "spotify:track:4s6u1peTvPjVBMMTzusJ1f"
     }
    ]
   },
   "vitinho": {
-   "fetched": "2026-12-04T07:54:31+00:00",
+   "fetched": "2026-12-18T21:57:25+00:00",
    "name": "Vitinho",
    "tracks": [
     {
@@ -3971,6 +3970,14 @@
       "09djLPsTydbIFC9duW5mQp"
      ],
      "artists": "Vitinho",
+     "name": "Sexto Sentido Quebrado - Ao Vivo",
+     "uri": "spotify:track:4k3ZRmOssbzjjOjm5iGsxs"
+    },
+    {
+     "artist_ids": [
+      "09djLPsTydbIFC9duW5mQp"
+     ],
+     "artists": "Vitinho",
      "name": "Não Me Vejo Sem Você - Ao Vivo",
      "uri": "spotify:track:6Bjodqpu1TWVoRFFQ5DtNa"
     },
@@ -3984,36 +3991,37 @@
     },
     {
      "artist_ids": [
-      "09djLPsTydbIFC9duW5mQp"
+      "09djLPsTydbIFC9duW5mQp",
+      "0ciLF0bOuu2BhqzCEZgHoB"
      ],
-     "artists": "Vitinho",
-     "name": "Sexto Sentido Quebrado - Ao Vivo",
-     "uri": "spotify:track:2tRfOBbTZEyj1P8UIy4yAA"
+     "artists": "Vitinho, Pixote",
+     "name": "Sem Perceber - Ao Vivo",
+     "uri": "spotify:track:35QVA4aLkkfiooChOruhy6"
     },
     {
      "artist_ids": [
       "09djLPsTydbIFC9duW5mQp"
      ],
      "artists": "Vitinho",
-     "name": "Pra Sempre Vou Te Amar (Forever By Your Side) - Ao Vivo",
-     "uri": "spotify:track:7DEMt5e7xGdN0pt7O9bfGg"
+     "name": "A Dor Desse Amor - Ao Vivo",
+     "uri": "spotify:track:3txRBqJxlMlIDsuKq6YK8g"
     },
     {
      "artist_ids": [
       "09djLPsTydbIFC9duW5mQp",
-      "1xKdiuYoOCM2oCMErUjvtq"
+      "4hpKB93agzoncsTXEstSpK"
      ],
-     "artists": "Vitinho, Rodriguinho",
-     "name": "Expectativa - Ao Vivo",
-     "uri": "spotify:track:77W8J07YVwP9F9SLZpO4pF"
+     "artists": "Vitinho, Suel",
+     "name": "Mega-Sena - Ao Vivo",
+     "uri": "spotify:track:3MdW2jdTQHbvOokoez67In"
     },
     {
      "artist_ids": [
       "09djLPsTydbIFC9duW5mQp"
      ],
      "artists": "Vitinho",
-     "name": "Iceberg - Ao Vivo",
-     "uri": "spotify:track:5PlCT8re0gMq7W3aBCznKc"
+     "name": "50 Tons - Ao Vivo",
+     "uri": "spotify:track:4N7YAWIUEYqntHh04Qdf8M"
     }
    ]
   },
@@ -4373,7 +4381,7 @@
    ]
   },
   "zeca pagodinho": {
-   "fetched": "2026-12-04T07:54:31+00:00",
+   "fetched": "2026-12-18T21:57:25+00:00",
    "name": "Zeca Pagodinho",
    "tracks": [
     {
@@ -4413,24 +4421,8 @@
       "3qZ2n5keOAat1SoF6bHwmb"
      ],
      "artists": "Zeca Pagodinho",
-     "name": "Quando A Gira Girou - Ao Vivo",
-     "uri": "spotify:track:6AHsV0Wb4t3ttgs5P4wsf6"
-    },
-    {
-     "artist_ids": [
-      "3qZ2n5keOAat1SoF6bHwmb"
-     ],
-     "artists": "Zeca Pagodinho",
      "name": "Verdade",
      "uri": "spotify:track:2Hw2kl2Vkthv8JMRKyQkCU"
-    },
-    {
-     "artist_ids": [
-      "3qZ2n5keOAat1SoF6bHwmb"
-     ],
-     "artists": "Zeca Pagodinho",
-     "name": "Faixa Amarela",
-     "uri": "spotify:track:3Rp4m03mbhlYgIeSWNP9xm"
     },
     {
      "artist_ids": [
@@ -4445,8 +4437,16 @@
       "3qZ2n5keOAat1SoF6bHwmb"
      ],
      "artists": "Zeca Pagodinho",
-     "name": "Poxa",
-     "uri": "spotify:track:1vfu6YFniH7hLipgI8RD2b"
+     "name": "Quando A Gira Girou - Ao Vivo",
+     "uri": "spotify:track:6AHsV0Wb4t3ttgs5P4wsf6"
+    },
+    {
+     "artist_ids": [
+      "3qZ2n5keOAat1SoF6bHwmb"
+     ],
+     "artists": "Zeca Pagodinho",
+     "name": "Faixa Amarela",
+     "uri": "spotify:track:3Rp4m03mbhlYgIeSWNP9xm"
     },
     {
      "artist_ids": [
